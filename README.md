@@ -21,7 +21,7 @@
 
 ```bash
 # 克隆仓库
-git clone [https://github.com/](https://github.com/)<你的用户名>/ResistToRich.git
+git clone https://github.com/UMENOYADO/ResistToRich.git
 cd ResistToRich
 
 # 安装依赖
